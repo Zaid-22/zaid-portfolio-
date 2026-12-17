@@ -1,14 +1,19 @@
 # Zaid Asaireh — Portfolio
 
-A responsive personal portfolio for a full-stack developer focused on ASP.NET Core, React, JavaScript, TypeScript, and SQL Server.
+A responsive personal portfolio for a full-stack developer focused on ASP.NET Core, Angular, React, JavaScript, TypeScript, and SQL Server.
 
 ## Features
 
-- Selected projects: TijarahJo, CarePoint, and StockPilot, with feature summaries and expandable engineering notes.
-- TijarahJo live demo link with a sample-data notice; StockPilot links to its source repository.
+- Selected projects: TijarahJo, CarePoint, and StockPilot, with zoomable screenshots, project summaries and engineering notes.
+- The screenshots use demo data. The chat, scheduling and inventory views were rendered locally with fictional records.
+- Select a screenshot to open it, then tap a detail or choose Zoom in. Swipe, scroll or use the arrow keys to pan. Escape closes the preview.
+- TijarahJo demo, CarePoint homepage and StockPilot demo guide.
 - Links to the implementation and tests in each project repository.
-- Responsive navigation, keyboard focus states, and reduced-motion support.
-- Technical skills, education, training, and contact links.
+- Dark by default, with an optional light theme stored locally. The WebGL hero reacts to pointer movement and stays still with reduced motion. A static image is available when WebGL 2 is unavailable.
+- Project views support horizontal swipes, keyboard selection and tap-to-zoom.
+- Responsive navigation with current-section indicators and keyboard focus states.
+- The sharing image and Open Graph metadata use the production URL at https://zaid-portfolio-phi.vercel.app/. Update the absolute URLs in `dist/index.html` if the domain changes.
+- Technical skills, education, certifications, training, contact links and a downloadable PDF CV.
 - Local fonts and artwork; no third-party runtime dependencies.
 
 ## Run locally
@@ -60,3 +65,8 @@ Keep project claims aligned with the linked code. The case studies describe the 
 ## Asset attribution
 
 Nimbus font licensing information is included in `dist/assets/font-license.txt`.
+
+
+## Assets
+
+Technology icons come from [Devicon](https://github.com/devicons/devicon) 2.18.0 under the included [MIT license](dist/assets/icons/devicon-license.txt). The organization marks come from the [Codenet Labs](https://codenetlabs.com/en/home) site icon and the Step by Step training certificate. Logos belong to their respective owners.
