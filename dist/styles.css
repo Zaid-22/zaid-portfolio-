@@ -166,24 +166,11 @@ summary:focus-visible {
 .brand {
   display: flex;
   align-items: center;
-  gap: 13px;
 }
-.brand-mark {
-  font: 700 2rem/1 var(--sans);
-  letter-spacing: -2px;
-  color: var(--accent);
-}
-.brand-text {
-  font-size: 0.94rem;
-  line-height: 1.2;
-  letter-spacing: -0.2px;
-}
-.brand-text small {
+.brand-logo {
   display: block;
-  font: 0.75rem/1.5 var(--mono);
-  color: var(--muted);
-  margin-top: 6px;
-  letter-spacing: 1px;
+  width: 52px;
+  height: 52px;
 }
 .nav-links {
   display: flex;
@@ -916,19 +903,9 @@ summary:focus-visible {
   .navigation {
     min-height: 74px;
   }
-  .brand {
-    gap: 10px;
-  }
-  .brand-mark {
-    font-size: 1.9rem;
-  }
-  .brand-text {
-    font-size: 0.875rem;
-  }
-  .brand-text small {
-    font-size: 0.75rem;
-    letter-spacing: 0;
-    margin-top: 4px;
+  .brand-logo {
+    width: 46px;
+    height: 46px;
   }
   .menu-toggle {
     display: flex;
@@ -1442,9 +1419,6 @@ html:has(dialog[open]) {
   .hero-actions .button .icon {
     display: none;
   }
-  .brand-text small {
-    font-size: 0.67rem;
-  }
 }
 
 /* A light canvas uses darker green ink, with the same lime action surfaces. */
@@ -1514,9 +1488,6 @@ html:has(dialog[open]) {
   }
   .nav-links {
     gap: 16px;
-  }
-  .brand-text small {
-    display: none;
   }
 }
 @media (max-width: 620px) {
